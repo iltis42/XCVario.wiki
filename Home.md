@@ -15,7 +15,7 @@ Prototype with white on Blue LCD Display:
 The current Soft- and Hardware features:
 
 - QNH Adjustment
-- Audio-Generator with adjustable Volume plus setup option for frequency and range
+- Audio-Generator with adjustable Volume and Deadband plus setup option for frequency and range
 - S2F (Speed2Fly) indicator with configurable MC and Ballast based on customizable Polar
 - Variometer display with adjustable range (1 m/s - 30 m/s), and damping ( 1s - 10s )
 - Classic Bluetooth for OpenVario interface with Android devices running XC Soar

@@ -11,3 +11,18 @@ The smart thing here is that ESP32 contains a bluetooth sender module, so we are
 
 Prototype with white on Blue LCD Display:
 ![LCD Display Prototype](https://github.com/iltis42/OpenIVario/blob/master/images/LCD-Display.jpg?raw=true)
+
+The current Soft- and Hardware features:
+
+- QNH Adjustment
+- Audio-Generator with adjustable Volume plus setup option for frequency and range
+- S2F (Speed2Fly) indicator with configurable MC and Ballast based on customizable Polar
+- Variometer display with adjustable range (1 m/s - 30 m/s), and damping ( 1s - 10s )
+- Classic Bluetooth for OpenVario interface with Android devices running XC Soar
+- High precision barometric Altimeter round 1 meter absolute
+- LCD Contrast Setting
+- Battery Voltage Indicator fine adjustable to compensate cable drop
+- Prepared with serial connector for FLARM data mapping
+
+
+

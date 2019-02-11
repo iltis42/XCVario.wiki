@@ -24,7 +24,5 @@ The current Soft- and Hardware features:
 - Battery Voltage Indicator fine adjustable to compensate cable drop
 - Prepared with serial connector for FLARM data mapping
 
-[Bill of Material: Display Board](https://github.com/iltis42/OpenIVario/blob/master/hardware/ivario-display.html)
-
 
 

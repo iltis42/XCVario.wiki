@@ -11,6 +11,7 @@ The smart thing here is that ESP32 contains a bluetooth sender module, so we are
 
 Prototype with white on Blue LCD Display:
 ![LCD Display Prototype](https://github.com/iltis42/OpenIVario/blob/master/images/Display.jpg?raw=true)
+![Sensor Board Prototype](https://github.com/iltis42/OpenIVario/blob/master/images/Sensorboard.jpg?raw=true)
 
 The current Soft- and Hardware features:
 

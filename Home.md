@@ -22,7 +22,8 @@ The current Soft- and Hardware features:
 - High precision barometric Altimeter round 1 meter absolute
 - LCD Contrast Setting
 - Battery Voltage Indicator fine adjustable to compensate cable drop
-- Prepared with serial connector for FLARM data mapping
+- Audio Switch for Vario/S2F Audio
+- Prepared for Gear Warning Option
 
 
 

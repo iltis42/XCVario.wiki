@@ -13,6 +13,7 @@ Prototype with white on Blue LCD Display:
 ![LCD Display Housing](https://github.com/iltis42/OpenIVario/blob/master/images/housing19.0118.png?raw=true)
 ![LCD Display PCB](https://github.com/iltis42/OpenIVario/blob/master/images/Display.jpg?raw=true)
 ![Sensor Board PCB](https://github.com/iltis42/OpenIVario/blob/master/images/Sensorboard.jpg?raw=true)
+[3D of Housing](https://github.com/iltis42/OpenIVario/blob/master/images/housing19.0118.html)
 
 The current Soft- and Hardware features:
 

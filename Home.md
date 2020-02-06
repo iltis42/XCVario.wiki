@@ -1,6 +1,6 @@
-Welcome to the OpenIVario wiki!
+Welcome to the OpenIVario Wiki!
 
-[Quick Demo](https://www.youtube.com/watch?v=Piu5SiNPaRg)
+[Quick Demo on YouTube](https://www.youtube.com/watch?v=Piu5SiNPaRg)
 
 The project is dedicated to my new flight computer development using ESP32 WROOM development board plus modern sensors such as BMP280, DS1820b, MP5004DP, and colored sunlight readable display display.
 It delivers data in the well know and documented OperVario format to any flight computer running XC-Soar.

@@ -33,7 +33,5 @@ The current Soft- and Hardware features:
 
 - Gerber files for PCB Available
 - 3D Printed Housing Available 
-- Schematic:
-[Sensor Board Schematic](https://github.com/iltis42/OpenIVario/blob/master/images/sensor.pdf)
-
-[Display Schematic](https://github.com/iltis42/OpenIVario/blob/master/images/ivario-display.pdf)
+- Schematic Sensor Board: [Sensor Board Schematic](https://github.com/iltis42/OpenIVario/blob/master/images/sensor.pdf)
+- Schematic Display Board: [Display Schematic](https://github.com/iltis42/OpenIVario/blob/master/images/ivario-display.pdf)

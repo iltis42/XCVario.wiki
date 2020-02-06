@@ -10,8 +10,8 @@ The design supports the follwing sensors:
 The smart thing here is that ESP32 contains a bluetooth sender module, so we are able to transmit all data to XCSoar in 'OpenVario' format, so XCSoar can operate as full glide computer with Speed to Fly command and more.
 
 Prototype with white on Blue LCD Display:
-![LCD Display Housing](https://github.com/iltis42/OpenIVario/blob/master/images/housing19.0118.png?raw=true)
-![LCD Display PCB](https://github.com/iltis42/OpenIVario/blob/master/images/Display.jpg?raw=true)
+
+![IPS Display 2.4 inch](https://raw.githubusercontent.com/iltis42/OpenIVario/master/images/IMG_20200207_000831_resized_20200207_120901714.jpg)
 ![Sensor Board PCB](https://github.com/iltis42/OpenIVario/blob/master/images/Sensorboard.jpg?raw=true)
 [3D of Housing](https://github.com/iltis42/OpenIVario/blob/master/images/housing19.0118.html)
 

@@ -17,16 +17,21 @@ Prototype with white on Blue LCD Display:
 
 The current Soft- and Hardware features:
 
-- QNH Adjustment
+- Easy QNH and McCready Adjustment
 - Audio-Generator with adjustable Volume and Deadband plus setup option for frequency and range
+- Option for Flap Position Indicator
 - S2F (Speed2Fly) indicator with configurable MC and Ballast based on customizable Polar
+- IAS (Indicated Airspeed) Indicator
+- Temperatur Indicator
+- Battery Charge Indicator
 - Variometer display with adjustable range (1 m/s - 30 m/s), and damping ( 1s - 10s )
-- Classic Bluetooth for OpenVario interface with Android devices running XC Soar
+- Classic Bluetooth for OpenVario Interface for Android devices running XC Soar
 - High precision barometric Altimeter round 1 meter absolute
-- LCD Contrast Setting
-- Battery Voltage Indicator fine adjustable to compensate cable drop
+- Sunlight readable 500 nits 2.4 inch IPS Technology Display
+- Battery Voltage Indicator
 - Audio Switch for Vario/S2F Audio
-- Prepared for Gear Warning Option
+- Detailed Setup Menu
+
 
 
 

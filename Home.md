@@ -35,4 +35,5 @@ The current Soft- and Hardware features:
 - 3D Printed Housing Available 
 - Schematic:
 [Sensor Board Schematic](https://github.com/iltis42/OpenIVario/blob/master/images/sensor.pdf)
+
 [Display Schematic](https://github.com/iltis42/OpenIVario/blob/master/images/ivario-display.pdf)

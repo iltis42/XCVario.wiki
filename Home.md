@@ -1,13 +1,15 @@
 Welcome to the OpenIVario wiki!
 
-The project is dedicated to my new flight computer development using ESP32 WROOM development board plus modern sensors such as BMP280, DS1820b, MP5004DP, and a monochrome 128x64 display e.g. OLED or LCD display as Vario Gauge. 
+The project is dedicated to my new flight computer development using ESP32 WROOM development board plus modern sensors such as BMP280, DS1820b, MP5004DP, and colored sunlight readable display display.
+It delivers data in the well know and documented OperVario format to any flight computer running XC-Soar.
+
 The design supports the follwing sensors:
 * Outside Temperature
 * Airspeed
 * Variometer
 * Barometric Altitude
 
-The smart thing here is that ESP32 contains a bluetooth sender module, so we are able to transmit all data to XCSoar in 'OpenVario' format, so XCSoar can operate as full glide computer with Speed to Fly command and more.
+The ESP32 module contains a bluetooth sender module, so we are able to transmit all data to XCSoar in 'OpenVario' format, so XCSoar can operate as full glide computer with TE-Vario, Barometric Altitude, Speed and more.
 
 Prototype with 500 nits 2.4 inch IPS Technology LCD Display:
 

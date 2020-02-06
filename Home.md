@@ -13,7 +13,6 @@ Prototype with white on Blue LCD Display:
 
 ![IPS Display 2.4 inch](https://raw.githubusercontent.com/iltis42/OpenIVario/master/images/IMG_20200207_000831_resized_20200207_120901714.jpg)
 ![Sensor Board PCB](https://github.com/iltis42/OpenIVario/blob/master/images/Sensorboard.jpg?raw=true)
-[3D of Housing](https://github.com/iltis42/OpenIVario/blob/master/images/housing19.0118.html)
 
 The current Soft- and Hardware features:
 
@@ -32,6 +31,8 @@ The current Soft- and Hardware features:
 - Audio Switch for Vario/S2F Audio
 - Detailed Setup Menu
 
-
-
-
+- Gerber files for PCB Available
+- 3D Printed Housing Available 
+- Schematic:
+[Sensor Board Schematic](https://github.com/iltis42/OpenIVario/blob/master/images/sensor.pdf)
+[Display Schematic](https://github.com/iltis42/OpenIVario/blob/master/images/ivario-display.pdf)

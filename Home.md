@@ -27,7 +27,7 @@ The current Soft- and Hardware features:
 - Loudspeaker integrated
 - Option for Flap Position Indicator
 - S2F (Speed2Fly) indicator with configurable MC and Ballast based on customizable Polar
-- More that 80 Polars are already included
+- More that 80 Polars are already included ( list in https://github.com/iltis42/OpenIVario/blob/master/main/Polars.cpp )
 - IAS (Indicated Airspeed) Indicator
 - Temperatur Indicator
 - Battery Charge Indicator

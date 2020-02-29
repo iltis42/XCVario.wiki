@@ -5,7 +5,7 @@ Welcome to the OpenIVario Wiki!
 * [Basic Function Demo](https://www.youtube.com/watch?v=zGldyS57ZgQ)
 
 The project is dedicated to my new flight computer development using ESP32 WROOM development board plus modern sensors such as BMP280, DS1820b, MP5004DP, and colored sunlight readable display display.
-It delivers data in the well know and documented OperVario format to any flight computer running XC-Soar.
+It delivers data in the well known and documented OperVario format to any flight computer running XC-Soar.
 
 The design supports the follwing sensors:
 * Outside Temperature
@@ -24,8 +24,10 @@ The current Soft- and Hardware features:
 
 - Easy QNH and McCready Adjustment
 - Audio-Generator with adjustable Volume and Deadband plus setup option for frequency and range
+- Loudspeaker integrated
 - Option for Flap Position Indicator
 - S2F (Speed2Fly) indicator with configurable MC and Ballast based on customizable Polar
+- More that 80 Polars are already included
 - IAS (Indicated Airspeed) Indicator
 - Temperatur Indicator
 - Battery Charge Indicator
